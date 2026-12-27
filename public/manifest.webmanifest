@@ -1,0 +1,13 @@
+{
+  "name": "SignalSwitch",
+  "short_name": "SignalSwitch",
+  "description": "Tactile daily deterministic optical-logic browser puzzle game.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F8F7F4",
+  "theme_color": "#F8F7F4",
+  "icons": [
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "./apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
